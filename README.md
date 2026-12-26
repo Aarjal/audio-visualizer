@@ -30,4 +30,8 @@ pure and simple html,css,js, canvas API and web audio API
 
 ## Take a glimpse 
 
+<img width="727" height="704" alt="2026-12-26_4-55-52 PM" src="https://github.com/user-attachments/assets/7ba3aa21-fecd-44d5-955e-491ee3cae00a" />
+<img width="724" height="681" alt="2026-12-26_4-56-02 PM" src="https://github.com/user-attachments/assets/1f4440ad-8946-4500-ae2f-352c31c9a856" />
+
+
 
