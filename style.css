@@ -1,0 +1,55 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: rgb(228, 206, 127);
+    text-align: center;
+    background: radial-gradient(
+    circle at center,
+    #201b11,
+    #090B10 65%
+    );
+min-height: 100vh;
+}
+header h1{
+    font-size: 3rem;
+    color: rgb(208, 159, 35);
+    letter-spacing: 12px;
+}
+header p{
+    color: #B89B5E;
+
+}
+canvas{
+    display: block;
+    margin:auto;
+    max-width: 100%;
+}
+.controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    padding: 15px;
+
+}
+button{
+    border: 1px solid #C9A44C;
+    background-color: transparent;
+    color: gold;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+audio{
+    max-width: 90%;
+    color-scheme: dark;
+}
+input[type="file"]::file-selector-button {
+    background: transparent;
+    color: #C9A44C;
+    border: 1px solid #C9A44C;
+    padding: 10px;
+    cursor: pointer;
+}

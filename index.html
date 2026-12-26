@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audio Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>O R B I T</h1>
+        <p> This is sound in motion..</p>
+    </header>
+    <main>
+        <canvas id="canvas" width="500" height="450"></canvas>
+        <div class="controls">
+            <input type="file" id="file" accept="audio/*">
+            <audio id="audio" controls></audio>
+            <button id="mode">Switch Mode</button>
+        </div>
+    </main>
+    
+    <script src="script.js"></script>
+</body>
+</html>
